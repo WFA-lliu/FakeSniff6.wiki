@@ -4,13 +4,15 @@
 
 ## Examples for _fakesniff.py_
 
-### To understand the usage
+### Usage
+To understand the usage
 
 ```sh
 python3 fakesniff.py -h
 ```
 
-### An example for executing _fakesniff.py_ with specified directory, UCC log, and the handle to be interpreted
+### Example 1
+An example for executing _fakesniff.py_ with specified directory, UCC log, and the handle to be interpreted
 
 ```sh
 python3 fakesniff.py -d  ../../Downloads/00178055/LOC-6.3.1.4_24G-To-WFA -f log_LOC-6.3.1.4_24G.log -i "192.168.250.96:9999" -o "192.168
@@ -36,7 +38,8 @@ user@LLIU-LAP1:/mnt/c/Users/lliu/source/FakeSniff6$
 
 </details>
 
-### An example for executing _fakesniff.py_ with specified directory, and UCC log; the handle will be retrieved automatically
+### Example 2
+An example for executing _fakesniff.py_ with specified directory, and UCC log; the handle will be retrieved automatically
 
 ```sh
 python3 fakesniff.py -a -d  ../../Downloads/00178055 -o "192.168.239.136"
@@ -64,13 +67,15 @@ user@LLIU-LAP1:/mnt/c/Users/lliu/source/FakeSniff6$
 
 ## Examples for _fakecall.py_
 
-### To understand the usage
+### Usage
+To understand the usage
 
 ```sh
 python3 fakecall.py -h
 ```
 
-### An example for executing _fakecall.py_ with specified directory, UCC log, and the handle to be interpreted; oriented/destination port is copied from the interpreted/source
+### Example 1
+An example for executing _fakecall.py_ with specified directory, UCC log, and the handle to be interpreted; oriented/destination port is copied from the interpreted/source
 
 ```sh
 python3 fakecall.py -v -d ../Downloads/00188657 -f log_VHT-5.2.63C_10.20.3_PASS.log -i "192.168.250.21:15000" -o "192.165.1.3"
@@ -91,7 +96,8 @@ user@latitude-3420:~/FakeSniff6$
 
 </details>
 
-### An example for executing _fakecall.py_ with specified directory, UCC log, and the handle to be interpreted; oriented/destination port is specified directly
+### Example 2
+An example for executing _fakecall.py_ with specified directory, UCC log, and the handle to be interpreted; oriented/destination port is specified directly
 
 ```sh
 python3 fakecall.py -v -d ../Downloads/00188657 -f log_VHT-5.2.63C_10.20.3_PASS.log -i "192.168.250.20:7004" -o "192.165.1.7:7000"
@@ -113,7 +119,8 @@ user@latitude-3420:~/FakeSniff6$
 
 </details>
 
-### An example for executing _fakecall.py_ with specified directory, and UCC log; the handle will be retrieved automatically
+### Example 3
+An example for executing _fakecall.py_ with specified directory, and UCC log; the handle will be retrieved automatically
 
 ```sh
 python3 fakecall.py -v -a -d ../Downloads -n QualcommVHT -o "192.165.100.123"
@@ -137,7 +144,8 @@ user@latitude-3420:~/FakeSniff6$
 
 </details>
 
-### Examples for executing _fakecall.py_ with specified directory, and UCC log; both $\color{limegreen}{stdout}$ and $\color{crimson}{stderr}$ are redirected to a file, and extra _time_ is used for total time elapsed measurement
+### Example 4
+Examples for executing _fakecall.py_ with specified directory, and UCC log; both $\color{limegreen}{stdout}$ and $\color{crimson}{stderr}$ are redirected to a file, and extra _time_ is used for total time elapsed measurement
 
 ```sh
 time python3 fakecall.py -v -a -d ../Downloads/vht/AP -n Marvell8964VHT -o "192.165.100.30" > fakesniff6-report-marvell-ap-aput.txt 2>&1
