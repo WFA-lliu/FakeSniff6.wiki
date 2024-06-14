@@ -184,3 +184,52 @@ user@latitude-3420:~/FakeSniff6$
 ```
 
 </details>
+
+***
+
+## Examples for _fakecount.py_
+
+### Usage
+To understand the usage
+
+```sh
+python3 fakecount.py -h
+```
+
+### Example 1
+An example for executing _fakecount.py_ with specified directory, UCC log, and the handle to be interpreted
+
+```sh
+python3 fakecount.py -v -d ../../Downloads/miscellaneous/2Q2024/WIFI6-1165/HE-5.48.1_24G_May-23-2024__06-31-23 -f log_HE-5.48.1_24G.log
+-i "192.168.250.5:9999"
+```
+
+<details>
+<summary>Sample output</summary>
+
+```sh
+user@LLIU-LAP1:/mnt/c/Users/lliu/source/FakeSniff6$ python3 fakecount.py -v -d ../../Downloads/miscellaneous/2Q2024/WIFI6-1165/HE-5.48.1_24G_May-23-2024__06-31-23 -f log_HE-5.48.1_24G.log
+-i "192.168.250.5:9999"
+INFO:root:invoked: sniffer_get_info;
+INFO:root:argv: status,COMPLETE,WfaSnifferVersion,Wi-FiTestSuite_v10.22.0-EHT-v1.0,SnifferDvSTA,iwlwifi-stack-dev:tags:jenkins-Linux_Core_build_bergbenj-7-128084,SnifferFwSTA,84.f4f25837.0,SwInfo,_5.15.0-25-generic,WiresharkVersion,3.4.8-7941deb-WFA-01,MapConfVersion,MapConfig_Consolidated-v0.2,Chipset,nuc,wlantest,893ac4618b62db767d68f134d393040a;
+INFO:root:result: malformed
+INFO:root:capi: sniffer_control_upload;result: consistent
+INFO:root:capi: sniffer_control_start;result: consistent
+INFO:root:capi: sniffer_control_stop;result: consistent
+INFO:root:capi: sniffer_control_filter_capture;result: consistent
+INFO:root:capi: sniffer_get_field_value;result: consistent
+INFO:root:capi: sniffer_control_filter_capture;result: consistent
+INFO:root:capi: sniffer_get_field_value;result: consistent
+INFO:root:capi: sniffer_control_start;result: consistent
+INFO:root:capi: sniffer_control_stop;result: consistent
+INFO:root:capi: sniffer_control_filter_capture;result: consistent
+INFO:root:capi: sniffer_control_field_check;result: consistent
+INFO:root:capi: sniffer_control_field_check;result: consistent
+INFO:root:invoked: sniffer_control_field_check,filename,HE-5481_TRAFFIC_NOMACK,RxMac,5c:80:b6:b4:e5:51,TxMac,00:03:7f:12:a9:a9,framename,qosdata,smpdu_format,1;
+INFO:root:argv: status,COMPLETE,CheckResult,FAIL;
+INFO:root:result: inconsistent
+dir: "../../Downloads/miscellaneous/2Q2024/WIFI6-1165/HE-5.48.1_24G_May-23-2024__06-31-23"; fn: "log_HE-5.48.1_24G.log"; suffix: ".pcapng.gz"; state: true; statistics: {'consistent': 12, 'inconsistent': 1, 'malformed': 1, 'omitted': 0}
+user@LLIU-LAP1:/mnt/c/Users/lliu/source/FakeSniff6$
+```
+
+</details>
